@@ -12,6 +12,7 @@ The config file currently consists of these config options:
   - `payoutAddress`: Your BHD payout address, required for FoxyPool type upstreams.
   - `type`: Used to distinguish different upstream types. Valid values are `socketio`and `foxypool`. If the upstream is FoxyPool, set it to `foxypool`. If the upstream is socket.io enabled Foxy-Proxy set it to `socketio`.
   - `minerName`: Set a custom miner name
+  - `minerAlias`: Set a custom miner alias in FoxyPool
   - `sendTargetDL`: Set a custom targetDL to send to the miners
   - `prio`: defines which upstream should have the higher priority when two blocks appear within the same max scan time. Defaults to 10.
   - `color`: Use the defined hex string as color for this upstream's name. eg `'#e2ad58'`
