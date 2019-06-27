@@ -16,3 +16,4 @@ The config file currently consists of these config options:
   - `sendTargetDL`: Set a custom targetDL to send to the miners
   - `prio`: defines which upstream should have the higher priority when two blocks appear within the same max scan time. Defaults to 10.
   - `color`: Use the defined hex string as color for this upstream's name. eg `'#e2ad58'`
+  - `minerColor`: Send the defined hex string to this upstream as a per miner color.
