@@ -1,17 +1,26 @@
 Here are some `config.yaml` examples to get you started:
 
-### Burst Pool and FoxyPool
+### FoxyPool multi mining
 
 ```bash
-scavengerBinPath: 'C:\\some\\path\\to\\scavenger.exe'
+minerBinPath: 'C:\\some\\path\\to\\scavenger.exe'
+minerType: scavenger
 logLevel: info
 listenAddr: '127.0.0.1:5000'
 upstreams:
-  - name: 'Burstcoin Space Pool'
-    url: 'http://pool.burstcoin.space:8124'
+  - name: 'FoxyPool BOOM'
+    type: foxypool
+    url: 'https://boom.foxypool.cf/mining'
+    payoutAddress: 'your BOOM payout address'
+    prio: 9
+    color: '#6576ce'
+  - name: 'FoxyPool BURST'
+    type: foxypool
+    url: 'https://burst.foxypool.cf/mining'
+    payoutAddress: 'your BURST payout address'
     prio: 10
-    color: '#4959ff'
-  - name: 'FoxyPool'
+    color: '#3c55d1'
+  - name: 'FoxyPool BHD'
     type: foxypool
     payoutAddress: 'your BHD payout address'
     prio: 11
