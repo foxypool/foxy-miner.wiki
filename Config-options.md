@@ -5,6 +5,7 @@ The config file currently consists of these config options:
 - `listenAddr`: a string representation of the address and port the miner should listen on and scavenger connect to (**required**)
 - `logLevel`: Can be one of the following values: `error`, `info`, `debug`. Defaults to `info`.
 - `useProfitability`: Set to true to use dynamic prios based on profitabilies of the coins.
+- `maxNumberOfChains`: Set the max number of chains that should be scanning. Can be combined with `useProfitability` to only mine the `n` most profitable chains.
 - `upstreams`: Array of upstream config objects, see below (**required**)
   - `name`: The name of the upstream, must be unique within the proxy (**required**)
   - `url`: The upstream url, **required** for generic uostreams and socket.io upstreams
