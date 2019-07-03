@@ -4,7 +4,7 @@ The config file currently consists of these config options:
 - `scavengerConfigPath`: the path to a custom scavenger config, will be passed with `-c /path/to/custom/config`
 - `listenAddr`: a string representation of the address and port the miner should listen on and scavenger connect to (**required**)
 - `logLevel`: Can be one of the following values: `error`, `info`, `debug`. Defaults to `info`.
-- `useProfitability`: Set to true to use dynamic weights based on profitabilies of the coins.
+- `useProfitability`: Set to true to use dynamic prios based on profitabilies of the coins.
 - `upstreams`: Array of upstream config objects, see below (**required**)
   - `name`: The name of the upstream, must be unique within the proxy (**required**)
   - `url`: The upstream url, **required** for generic uostreams and socket.io upstreams
