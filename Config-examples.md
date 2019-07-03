@@ -12,18 +12,18 @@ upstreams:
     type: foxypool
     url: 'https://boom.foxypool.cf/mining'
     payoutAddress: 'your BOOM payout address'
-    prio: 9
+    weight: 9
     color: '#6576ce'
   - name: 'FoxyPool BURST'
     type: foxypool
     url: 'https://burst.foxypool.cf/mining'
     payoutAddress: 'your BURST payout address'
-    prio: 10
+    weight: 10
     color: '#3c55d1'
   - name: 'FoxyPool BHD'
     type: foxypool
     payoutAddress: 'your BHD payout address'
-    prio: 11
+    weight: 11
     color: '#e25898'
 ```
 ---
