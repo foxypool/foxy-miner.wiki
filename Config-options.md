@@ -6,6 +6,7 @@ The config file currently consists of these config options:
 - `logLevel`: Can be one of the following values: `error`, `info`, `debug`. Defaults to `info`.
 - `useProfitability`: Set to true to use dynamic prios based on profitabilies of the coins.
 - `maxNumberOfChains`: Set the max number of chains that should be scanning. Can be combined with `useProfitability` to only mine the `n` most profitable chains.
+- `assumeScannedAfter`: Set to the number of seconds the miner should take at most, forces a chain switch when exceeded. Useful for miners where sometimes drives drop out and no `finished` line is printed.
 - `upstreams`: Array of upstream config objects, see below (**required**)
   - `name`: The name of the upstream, must be unique within the proxy (**required**)
   - `url`: The upstream url, **required** for generic uostreams and socket.io upstreams
