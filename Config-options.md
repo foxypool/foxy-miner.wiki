@@ -4,7 +4,7 @@ The config file currently consists of these config options:
 - `scavengerConfigPath`: the path to a custom scavenger config, will be passed with `-c /path/to/custom/config`
 - `listenAddr`: a string representation of the address and port the miner should listen on and scavenger connect to (**required**)
 - `logLevel`: Can be one of the following values: `error`, `info`, `debug`. Defaults to `info`.
-- `useProfitability`: Set to true to use dynamic prios based on profitabilies of the coins.
+- `useProfitability`: Set to true to use dynamic prios based on profitabilities of the coins.
 - `maxNumberOfChains`: Set the max number of chains that should be scanning. Can be combined with `useProfitability` to only mine the `n` most profitable chains.
 - `assumeScannedAfter`: Set to the number of seconds the miner should take at most, forces a chain switch when exceeded. Useful for miners where sometimes drives drop out and no `finished` line is printed.
 - `upstreams`: Array of upstream config objects, see below (**required**)
