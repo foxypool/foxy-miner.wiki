@@ -12,7 +12,7 @@ The config file currently consists of these config options:
   - `url`: The upstream url, **required** for generic uostreams and socket.io upstreams
   - `updateMiningInfoInterval`: Change the default 1000 msec update interval, value is in ms
   - `accountKey`: Add the supplied account key to miningInfo and nonceSubmission requests
-  - `payoutAddress`: Your BHD payout address, required for FoxyPool type upstreams.
+  - `payoutAddress`: Your payout address, required for FoxyPool type upstreams.
   - `type`: Used to distinguish different upstream types. Valid values are `socketio`and `foxypool`. If the upstream is FoxyPool, set it to `foxypool`. If the upstream is socket.io enabled Foxy-Proxy set it to `socketio`.
   - `minerName`: Set a custom miner name
   - `accountName`: Set a custom account name in FoxyPool
