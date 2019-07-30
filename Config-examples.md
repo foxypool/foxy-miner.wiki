@@ -22,8 +22,8 @@ upstreams:
     payoutAddress: 'your BURST payout address'
     accountName: 'your desired name'
     weight: 9
-	color: '#3c55d1'
-	coin: BURST
+    color: '#3c55d1'
+    coin: BURST
   - name: 'FoxyPool BOOM'
     type: foxypool
     url: 'https://0-100-boom.foxypool.cf'
@@ -31,13 +31,13 @@ upstreams:
     accountName: 'your desired name'
     weight: 10
     color: '#6576ce'
-	coin: BOOM
+    coin: BOOM
   - name: 'FoxyPool BHD'
     type: foxypool
     payoutAddress: 'your BHD payout address'
     accountName: 'your desired name'
     weight: 11
     color: '#e25898'
-	coin: BHD
+    coin: BHD
 ```
 ---
