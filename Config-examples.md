@@ -12,11 +12,10 @@ upstreams:
     type: foxypool
     url: 'https://0-100-disc.foxypool.cf'
     payoutAddress: 'your DISC payout address'
-	accountName: 'your desired name'
+    accountName: 'your desired name'
     weight: 8
     color: '#16702a'
     coin: DISC
-    disabled: false
   - name: 'FoxyPool BURST'
     type: foxypool
     url: 'https://0-100-burst.foxypool.cf'
