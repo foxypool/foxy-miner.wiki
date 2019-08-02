@@ -20,4 +20,4 @@ The config file currently consists of these config options:
   - `weight`: defines which upstream should have the higher priority when two blocks appear within the same max scan time. Defaults to 10.
   - `color`: Use the defined hex string as color for this upstream's name. eg `'#e2ad58'`
   - `minerColor`: Send the defined hex string to this upstream as a per miner color.
-  - `coin`: Required for `useProfitability` and correct block explorer links. Possible values are: `BHD`, `BURST`, `BOOM`, `DISC`.
+  - `coin`: Required for `useProfitability`. Possible values are: `BHD`, `BURST`, `BOOM`, `DISC`.
