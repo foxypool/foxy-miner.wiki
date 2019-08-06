@@ -1,7 +1,8 @@
 The config file currently consists of these config options:
 
-- `scavengerBinPath`: the binary path of scavenger (**required**)
-- `scavengerConfigPath`: the path to a custom scavenger config, will be passed with `-c /path/to/custom/config`
+- `minerType`: Supported types are: `scavenger` or `conqueror`.
+- `minerBinPath`: the binary path of scavenger / conqueror (**required**)
+- `minerConfigPath`: the path to a custom miner config, will be passed with `-c /path/to/custom/config`
 - `listenAddr`: a string representation of the address and port the miner should listen on and scavenger connect to (**required**)
 - `noColors`: Disable colors.
 - `humanizeDeadlines`: Set to true to show humanized deadlines instead of seconds.
