@@ -12,17 +12,17 @@ npm i -g foxy-miner
 foxy-miner
 ```
 
-4. A config file will be generated for you
+4. A setup wizard will guide you through the setup. After successfully completing the wizard a config file will be generated:
 ```
 config.yaml
 ```
 
-5. Edit the config file to your preferences, some example configs are located [here](https://github.com/felixbrucker/foxy-miner/wiki/Config-examples). This can be done using any Texteditor like Notepad when using Windows or `nano` when using Linux:
+5. (Optional) You can further edit the config file to your preferences, the available configs options are located [here](https://github.com/felixbrucker/foxy-miner/wiki/Config-options). This can be done using any Texteditor like Notepad when using Windows or `nano` when using Linux:
 ```
 nano config.yaml
 ```
 
-6. Make sure your scavenger binary path is correctly set inside the config and that your scavenger config points to the defined listenAddr of foxy-miner.
+6. Make sure your scavenger / conqueror config points to the defined listen address of foxy-miner.
 
 7. When done just start the miner again and it will pick up your config:
 ```
