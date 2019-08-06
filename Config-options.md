@@ -1,6 +1,6 @@
 The config file currently consists of these config options:
 
-- `minerType`: Supported types are: `scavenger` or `conqueror`.
+- `minerType`: Supported types are: `scavenger` or `conqueror` (**required**)
 - `minerBinPath`: the binary path of scavenger / conqueror (**required**)
 - `minerConfigPath`: the path to a custom miner config, will be passed with `-c /path/to/custom/config`
 - `listenAddr`: a string representation of the address and port the miner should listen on and scavenger connect to (**required**)
