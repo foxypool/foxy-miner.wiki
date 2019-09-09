@@ -9,21 +9,12 @@ logLevel: info
 listenAddr: '127.0.0.1:5000'
 humanizeDeadlines: true
 upstreams:
-  - name: FoxyPool DISC
-    type: foxypool
-    url: 'https://disc.foxypool.cf'
-    payoutAddress: 'your DISC payout address'
-    accountName: 'your desired name'
-    weight: 8
-    color: '#16702a'
-    coin: DISC
-    doNotInterruptAbovePercent: 95
   - name: FoxyPool BURST
     type: foxypool
     url: 'https://burst.foxypool.cf'
     payoutAddress: 'your BURST payout address'
     accountName: 'your desired name'
-    weight: 9
+    weight: 8
     color: '#3c55d1'
     coin: BURST
     doNotInterruptAbovePercent: 95
@@ -32,7 +23,7 @@ upstreams:
     url: 'https://boom.foxypool.cf'
     payoutAddress: 'your BOOM payout address'
     accountName: 'your desired name'
-    weight: 10
+    weight: 9
     color: '#6576ce'
     coin: BOOM
     doNotInterruptAbovePercent: 95
@@ -41,9 +32,18 @@ upstreams:
     url: 'https://lhd.foxypool.cf'
     payoutAddress: 'your LHD payout address'
     accountName: 'your desired name'
-    weight: 11
+    weight: 10
     color: '#d3d3d3'
     coin: LHD
+    doNotInterruptAbovePercent: 95
+  - name: FoxyPool DISC
+    type: foxypool
+    url: 'https://disc.foxypool.cf'
+    payoutAddress: 'your DISC payout address'
+    accountName: 'your desired name'
+    weight: 11
+    color: '#16702a'
+    coin: DISC
     doNotInterruptAbovePercent: 95
   - name: FoxyPool BHD
     type: foxypool
