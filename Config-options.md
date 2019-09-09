@@ -3,6 +3,7 @@ The config file currently consists of these config options:
 - `minerType`: Supported types are: `scavenger` or `conqueror` (**required**)
 - `minerBinPath`: the binary path of scavenger / conqueror (**required**)
 - `minerConfigPath`: the path to a custom miner config, will be passed with `-c /path/to/custom/config`
+- `minerColor`: Set to a color to display for this miner in multi miner setups.
 - `listenAddr`: a string representation of the address and port the miner should listen on and scavenger connect to (**required**)
 - `noColors`: Disable colors.
 - `humanizeDeadlines`: Set to true to show humanized deadlines instead of seconds.
@@ -11,6 +12,10 @@ The config file currently consists of these config options:
 - `maxNumberOfChains`: Set the max number of chains that should be scanning. Can be combined with `useProfitability` to only mine the `n` most profitable chains.
 - `assumeScannedAfter`: Set to the number of seconds the miner should take at most, forces a chain switch when exceeded. Useful for miners where sometimes drives drop out and no `finished` line is printed.
 - `accountColors`: Set your accountId to color associations here.
+- `useEcoBlockRewards`: Set to true to enable eco block rewards for `useProfitability` option.
+- `hideScanProgress`: Set to true to hide the miners scan progress. Useful for conqueror with pm2.
+- `minerOutputToConsole`: Set to true to redirect all output of the miner directly to the console without processing/parsing it.
+- `dashboardLogLines`: Defaults to 16, set the log lines used in the cli dashboard. 
 - `upstreams`: Array of upstream config objects, see below (**required**)
   - `name`: The name of the upstream, must be unique within the proxy (**required**)
   - `url`: The upstream url, **required** for generic uostreams and socket.io upstreams
@@ -24,4 +29,14 @@ The config file currently consists of these config options:
   - `weight`: defines which upstream should have the higher priority when two blocks appear within the same max scan time. Defaults to 10.
   - `color`: Use the defined hex string as color for this upstream's name. eg `'#e2ad58'`
   - `minerColor`: Send the defined hex string to this upstream as a per miner color.
-  - `coin`: Required for `useProfitability`. Possible values are: `BHD`, `BURST`, `BOOM`, `DISC`.
+  - `coin`: Required for `useProfitability`. Possible values are: `BHD`, `BURST`, `BOOM`, `DISC`, `LHD`. to mine on hdpool's LHD pool set it to LHD.
+  - `disabled`: Set to true to disable this upstream.
+  - `submitProbability`: 95 for 95% submit probability per round (based on capacity and netDiff)
+  - `doNotInterruptAbovePercent`: 80 for completing scans with this progress percentage even on higher prio chains.
+
+- `miner`: An array of upstreams + miner configs (minerType, minerBinPath, minerConfigPath, minerColor)
+  - `upstreams`
+  - `minerType`
+  - `minerConfigPath`
+  - `minerType`
+  - `minerColor`
