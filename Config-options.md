@@ -34,7 +34,7 @@ The config file currently consists of these config options:
   - `submitProbability`: 95 for 95% submit probability per round (based on capacity and netDiff)
   - `doNotInterruptAbovePercent`: 80 for completing scans with this progress percentage even on higher prio chains.
 
-- `miner`: An array of upstreams + miner configs
+- `miner`: An array of upstreams + miner configs, used only for multi miner setups
   - `upstreams`
   - `minerType`
   - `minerConfigPath`
