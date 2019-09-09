@@ -7,37 +7,52 @@ minerBinPath: 'C:\\some\\path\\to\\scavenger.exe'
 minerType: scavenger
 logLevel: info
 listenAddr: '127.0.0.1:5000'
+humanizeDeadlines: true
 upstreams:
   - name: FoxyPool DISC
     type: foxypool
-    url: 'https://0-100-disc.foxypool.cf'
+    url: 'https://disc.foxypool.cf'
     payoutAddress: 'your DISC payout address'
     accountName: 'your desired name'
     weight: 8
     color: '#16702a'
     coin: DISC
-  - name: 'FoxyPool BURST'
+    doNotInterruptAbovePercent: 95
+  - name: FoxyPool BURST
     type: foxypool
-    url: 'https://0-100-burst.foxypool.cf'
+    url: 'https://burst.foxypool.cf'
     payoutAddress: 'your BURST payout address'
     accountName: 'your desired name'
     weight: 9
     color: '#3c55d1'
     coin: BURST
-  - name: 'FoxyPool BOOM'
+    doNotInterruptAbovePercent: 95
+  - name: FoxyPool BOOM
     type: foxypool
-    url: 'https://0-100-boom.foxypool.cf'
+    url: 'https://boom.foxypool.cf'
     payoutAddress: 'your BOOM payout address'
     accountName: 'your desired name'
     weight: 10
     color: '#6576ce'
     coin: BOOM
-  - name: 'FoxyPool BHD'
+    doNotInterruptAbovePercent: 95
+  - name: FoxyPool LHD
     type: foxypool
-    payoutAddress: 'your BHD payout address'
+    url: 'https://lhd.foxypool.cf'
+    payoutAddress: 'your LHD payout address'
     accountName: 'your desired name'
     weight: 11
+    color: '#d3d3d3'
+    coin: LHD
+    doNotInterruptAbovePercent: 95
+  - name: FoxyPool BHD
+    type: foxypool
+    url: 'https://bhd.foxypool.cf'
+    payoutAddress: 'your BHD payout address'
+    accountName: 'your desired name'
+    weight: 12
     color: '#e25898'
     coin: BHD
+    doNotInterruptAbovePercent: 95
 ```
 ---
