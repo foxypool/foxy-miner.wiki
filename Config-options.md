@@ -29,7 +29,7 @@ The config file currently consists of these config options:
   - `weight`: defines which upstream should have the higher priority when two blocks appear within the same max scan time. Defaults to 10.
   - `color`: Use the defined hex string as color for this upstream's name. eg `'#e2ad58'`
   - `minerColor`: Send the defined hex string to this upstream as a per miner color.
-  - `coin`: Required for `useProfitability`. Possible values are: `BHD`, `BURST`, `BOOM`, `DISC`, `LHD`. to mine on hdpool's LHD pool set it to LHD.
+  - `coin`: Required for `useProfitability`. Possible values are: `BHD`, `BURST`, `BOOM`, `DISC`, `LHD`.
   - `disabled`: Set to true to disable this upstream.
   - `submitProbability`: 95 for 95% submit probability per round (based on capacity and netDiff)
   - `doNotInterruptAbovePercent`: 80 for completing scans with this progress percentage even on higher prio chains.
