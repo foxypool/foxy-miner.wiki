@@ -9,6 +9,15 @@ logLevel: info
 listenAddr: '127.0.0.1:5000'
 humanizeDeadlines: true
 upstreams:
+  - name: FoxyPool HDD
+    type: foxypool
+    url: 'https://hdd.foxypool.cf:8443'
+    payoutAddress: 'your HDD payout address'
+    accountName: 'your desired name'
+    weight: 7
+    color: '#ff4aa1'
+    coin: HDD
+    doNotInterruptAbovePercent: 95
   - name: FoxyPool BURST
     type: foxypool
     url: 'https://burst.foxypool.cf'
@@ -38,7 +47,7 @@ upstreams:
     doNotInterruptAbovePercent: 95
   - name: FoxyPool DISC
     type: foxypool
-    url: 'https://disc.foxypool.cf'
+    url: 'https://disc.foxypool.cf:8443'
     payoutAddress: 'your DISC payout address'
     accountName: 'your desired name'
     weight: 11
