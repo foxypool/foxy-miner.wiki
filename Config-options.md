@@ -27,6 +27,7 @@ The config file currently consists of these config options:
   - `accountName`: Set a custom account name in FoxyPool
   - `sendTargetDL`: Set a custom targetDL to send to the miners
   - `weight`: defines which upstream should have the higher priority when two blocks appear within the same max scan time. Defaults to 10.
+  - `minWeight`: If configured discard all new blocks with a weight below this value for this upstream
   - `color`: Use the defined hex string as color for this upstream's name. eg `'#e2ad58'`
   - `minerColor`: Send the defined hex string to this upstream as a per miner color.
   - `coin`: Required for `useProfitability`. Possible values are: `BHD`, `BURST`, `BOOM`, `DISC`, `LHD`.
