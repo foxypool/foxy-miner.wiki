@@ -35,6 +35,7 @@ The config file currently consists of these config options:
   - `submitProbability`: 95 for 95% submit probability per round (based on capacity and netDiff)
   - `doNotInterruptAbovePercent`: 80 for completing scans with this progress percentage even on higher prio chains.
   - `distributionRatio`: Your preferred distribution ratio (DR) on Foxy-Pools. Eg. `'50-50'` or `'100-0'`
+  - `allowMiningToBeHalted`: Set to true to allow pools and foxy-miner to stop mining a coin should it not make sense to mine it currently (discarding block or btb oversize)
   - `walletUrl`: Can be configured with a BTB wallet to detect if we are oversize and should halt mining
 
 - `miner`: An array of upstreams + miner configs, used only for multi miner setups
